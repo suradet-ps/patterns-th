@@ -1,20 +1,13 @@
 # patterns-th
 
-```
-██████╗  █████╗ ████████╗████████╗███████╗██████╗ ███╗   ██╗███████╗         ████████╗██╗  ██╗
-██╔══██╗██╔══██╗╚══██╔══╝╚══██╔══╝██╔════╝██╔══██╗████╗  ██║██╔════╝         ╚══██╔══╝██║  ██║
-██████╔╝███████║   ██║      ██║   █████╗  ██████╔╝██╔██╗ ██║███████╗   █████╗   ██║   ███████║
-██╔═══╝ ██╔══██║   ██║      ██║   ██╔══╝  ██╔══██╗██║╚██╗██║╚════██║   ╚════╝   ██║   ██╔══██║
-██║     ██║  ██║   ██║      ██║   ███████╗██║  ██║██║ ╚████║███████║            ██║   ██║  ██║
-╚═╝     ╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝            ╚═╝   ╚═╝  ╚═╝
-```
+[![Deploy](https://github.com/suradet-ps/patterns-th/actions/workflows/docs.yml/badge.svg)](https://github.com/suradet-ps/patterns-th/actions/workflows/docs.yml)
+[![GitHub Pages](https://img.shields.io/badge/Pages-live-2ea44f)](https://suradet-ps.github.io/patterns-th/)
+[![License: MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/suradet-ps/patterns-th/issues)
 
 ---
 
 ## ◆ PULSE
-
-[![GitHub Pages](https://img.shields.io/badge/Pages-live-2ea44f)](https://suradet-ps.github.io/patterns-th/)
-[![License](https://img.shields.io/badge/license-MPL--2.0-blue.svg)](#-anatomy)
 
 A Rust design pattern has a name, a shape, and a trade-off - patterns-th
 is the Thai bridge to that catalogue. This is the complete Thai
