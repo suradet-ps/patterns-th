@@ -93,7 +93,7 @@ fn deref<'a>(&'a self) -> &'a T {
 [สำนวนการคืนทรัพยากรใน destructor](../../idioms/dtor-finally.md)
 
 RAII เป็นแพตเทิร์นที่พบเห็นได้ทั่วไปในภาษา C++:
-[cppreference.com](http://en.cppreference.com/w/cpp/language/raii),
+[cppreference.com](https://web.archive.org/web/20260918073742/https://en.cppreference.com/cpp/language/raii),
 [wikipedia][wikipedia]
 
 [wikipedia]: https://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization
